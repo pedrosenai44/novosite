@@ -1,0 +1,62 @@
+body{
+    background-color: rgb(0, 0, 0);
+}
+h1{
+    color: white;
+    font-family: 'Roboto', sans-serif;
+}
+.title {
+    color: red;
+    font-family: 'Roboto', sans-serif;
+}
+.formname{
+    background-color:gray ;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    height: 240px;
+    margin: 0;
+    border-radius: 15px;
+    font-family: 'Roboto', sans-serif;
+}
+form{
+    width: 100%;
+}
+.sendbutton{
+    background-color: red;
+    color: rgb(0, 0, 0);
+    border-radius: 8px;
+    border-style: solid;
+    font-family: 'Roboto', sans-serif;
+    box-shadow: 1px 2px 3px 1px;
+    height: 22px;
+}
+.sendtext{
+    color: black;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: rgb(0, 0, 0);
+    font-family: 'Roboto', sans-serif;
+    box-shadow: 1px 2px 3px 1px;
+    height: 15px;
+    transition: height 0.3s;
+}
+.sendtext:hover{
+    height: 20px;
+}
+#ola{
+    text-align: center;
+    justify-content: center;
+    font-size: 50px;
+    margin:auto;
+    padding:auto;
+    font-family: 'Roboto', sans-serif;
+}
+ @keyframes destaque {
+        0% {transform: scale(1); color: black;}
+        50% {transform: scale(1.2); color: crimson;}
+        100% {transform: scale(1); color: black;}
+    }
+    .animado {
+        animation: destaque 0.6s ease-in-out;
+    }
