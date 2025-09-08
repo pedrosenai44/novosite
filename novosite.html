@@ -30,19 +30,33 @@
    </main>
     <!--Rodapé da página-->
    <footer>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti praesentium sit repudiandae dolores porro distinctio hic odit ad in architecto, quidem aspernatur, veniam et necessitatibus saepe quisquam vero voluptatibus sapiente?</p>
+    <p>Non debitis modi voluptatum, cumque consequuntur qui. Doloribus nesciunt suscipit cumque tempore corporis earum, officiis nihil optio vero saepe iure fugiat laboriosam itaque, quaerat doloremque sit necessitatibus excepturi. Iusto, animi.</p>
+    <p>Voluptas error hic modi nisi laborum mollitia placeat eveniet ut autem qui eos non reprehenderit eum nobis, quam molestias, ducimus odit. Consectetur repellat eos reiciendis delectus voluptas minus asperiores esse.</p>
    </footer>
    <!--JavaScript da página-->
     <script>
         function mudarNome(){
             var nome = document.getElementById("fname").value;
-           document.getElementById("ola").textContent = "olá " + nome ; 
+           document.getElementById("ola").textContent = "olá " + nome;
+
+           if(nome == "Nome"|| nome == "nome") return document.getElementById('ola').textContent = 'digite seu nome por favor!';
+
         }
        function animar(){
+        const nome = document.getElementById("fname").value;
         const ola = document.getElementById("ola");
+        if (nome === "Nome" || nome === "nome") {
+        ola.textContent = "Digite seu nome por favor!";
+        ola.className = "vermelho animado";
+    } else {
+        ola.textContent = "Olá " + nome;
+        ola.className = "verde animado";
+    }
         ola.classList.add("animado");
         setTimeout(() => {
             ola.classList.remove("animado");
-        }, 600);
+        }, 900);
        }
     </script>
 </body>
